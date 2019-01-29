@@ -2,7 +2,7 @@ Date: January 29, 2019
 
 #                                            Agile Scrum 1
 ## Outline
-#### Attendees
+########  Attendees
 * Sloan
 * Kene
 * David
