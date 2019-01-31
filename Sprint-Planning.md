@@ -19,8 +19,8 @@ Date: January 29, 2019
 * Begin layout for the website
 
 ### Time Span
-Presentation due date: Monday, March 4th, 2019 
-Remaining Days: 34
+Presentation due date: Friday, Febuary 8th, 2019 
+Remaining Days: 10 
 
 
 
