@@ -19,12 +19,12 @@ Date: January 31, 2019
 * discuss goals for final product
   * snowboarding game 
 
-###Today's Assignments
-    * Ben - user stories
-    * Sloan - user stories & wiki 
-    * Kene - begin developement of game
-    * David - begin developement of website
-    * Drake - find avatars & help Kene with the game
+### Today's Assignments
+* Ben - user stories
+* Sloan - user stories & wiki 
+* Kene - begin developement of game
+* David - begin developement of website
+* Drake - find avatars & help Kene with the game
 
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
