@@ -17,7 +17,7 @@ Date: January 31, 2019
 * discuss & make final decision on game idea 
   * We used the no internet dinosaur game as our inspiration 
 * discuss theme for website and game 
-img src ="https://i.postimg.cc/SRpyLXmc/Screen-Shot-2019-02-04-at-12-12-33-PM.png"
+  * we used the no internet dinasour game as inspiration <img src ="https://i.postimg.cc/SRpyLXmc/Screen-Shot-2019-02-04-at-12-12-33-PM.png">
 * discuss goals for final product
   * snowboarding game 
 
@@ -28,7 +28,7 @@ img src ="https://i.postimg.cc/SRpyLXmc/Screen-Shot-2019-02-04-at-12-12-33-PM.pn
 * David - begin development of website
 * Drake - find avatars & help Kene with the game
 
-###Today's Work
+### Today's Work
 * [User Stories](https://docs.google.com/document/d/1RydpySzkc6KKhK3EsRtTfmlZ-hSfvxCSNY7H8DwcaIA/edit?usp=sharing)
 * [Game Code]
 * [Website Code](https://sloan-s-slayer-s-co.github.io/Game/)
