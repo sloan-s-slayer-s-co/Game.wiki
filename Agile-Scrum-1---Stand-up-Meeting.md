@@ -18,7 +18,8 @@ Date: January 31, 2019
 * discucss theme for website and game 
 * discuss goals for final product
   * snowboarding game 
-* Assign Tasks for everybody to accomplish today 
+
+###Today's Assignments
     * Ben - user stories
     * Sloan - user stories & wiki 
     * Kene - begin developement of game
@@ -26,7 +27,7 @@ Date: January 31, 2019
     * Drake - find avatars & help Kene with the game
 
 ### Time Span
-Presentation due date: Friday, Febuary 8th, 2019 
-Remaining Days: 8 
+* Presentation due date: Friday, Febuary 8th, 2019 
+* Remaining Days: **8**  
 
 
