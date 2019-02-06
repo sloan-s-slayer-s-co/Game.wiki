@@ -13,11 +13,11 @@ Date: January 31, 2019
 * nobody
 
 ### Agenda  
-* Stand-up meeting 
+* Stand-up meeting (below is some picture of what we did during the stand up meeting
 * discuss & make final decision on game idea 
   * We used the no internet dinosaur game as our inspiration 
 * discuss theme for website and game 
-  * we used the no internet dinasour game as possible inspiration <img src ="https://i.postimg.cc/SRpyLXmc/Screen-Shot-2019-02-04-at-12-12-33-PM.png">
+  * we used the no internet dinasour game as possible inspiration <img src ="https://i.postimg.cc/wByfFx5g/IMG-3551.jpg">
 * discuss goals for final product
   * snowboarding game 
 
