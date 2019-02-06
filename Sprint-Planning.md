@@ -16,6 +16,7 @@ Date: January 29, 2019
 * Assess time-span
 * Discuss and make user stories
 * Make a theme for the game
+  * We decided on our theme being "Snow Day"
 * Begin layout for the website
 
 ### Role Assignments
