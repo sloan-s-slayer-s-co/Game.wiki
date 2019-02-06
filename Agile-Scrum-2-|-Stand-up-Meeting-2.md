@@ -39,7 +39,7 @@ Date: February  4, 2019
 * [User Stories](https://docs.google.com/document/d/1RydpySzkc6KKhK3EsRtTfmlZ-hSfvxCSNY7H8DwcaIA/edit?usp=sharing)
 * [Game Code](https://github.com/sloan-s-slayer-s-co/Game)
 * [Website Code](https://sloan-s-slayer-s-co.github.io/Website/)
-* [Power Point] (https://docs.google.com/presentation/d/1rUSFNJLJkiH5sLUGaEZc91LOZxKDxB5QA3wAZWxly1M/edit?usp=sharing)
+* [Power Point](https://docs.google.com/presentation/d/1rUSFNJLJkiH5sLUGaEZc91LOZxKDxB5QA3wAZWxly1M/edit?usp=sharing)
 
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
