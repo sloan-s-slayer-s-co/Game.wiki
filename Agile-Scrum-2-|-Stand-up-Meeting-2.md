@@ -13,7 +13,8 @@ Date: February  4, 2019
 * nobody
 
 ### Agenda 
-* Stand-up meeting
+* Stand-up meeting (below is a snapshot of what we were doing)
+
 * Debrief progress over the weekend 
 * Discuss and plan presentation
 * Discuss and plan website 
