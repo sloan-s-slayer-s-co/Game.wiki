@@ -40,6 +40,7 @@ Date: February  4, 2019
 * [Game Code](https://github.com/sloan-s-slayer-s-co/Game)
 * [Website Code](https://sloan-s-slayer-s-co.github.io/Website/)
 * [Power Point] (https://docs.google.com/presentation/d/1rUSFNJLJkiH5sLUGaEZc91LOZxKDxB5QA3wAZWxly1M/edit?usp=sharing)
+
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
 * Remaining Days: **8** 
