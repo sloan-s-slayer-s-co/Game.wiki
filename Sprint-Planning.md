@@ -16,7 +16,7 @@ Date: January 29, 2019
 * Assess time-span
 * Discuss and make user stories
 * Make a theme for the game
-  * We decided on our theme being "Snow Day"
+  * We decided on our theme being "A winter adventure"
 * Begin layout for the website
 
 ### Role Assignments
@@ -25,6 +25,7 @@ Date: January 29, 2019
 * Ben - Writter 
 * Drake - Creator 
 * David - Developer 
+
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
 * Remaining Days: **10** 
