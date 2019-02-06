@@ -14,10 +14,14 @@ Date: January 31, 2019
 
 ### Agenda  
 * Stand-up meeting (below is some picture of what we did during the stand up meeting
+<img src ="https://i.postimg.cc/wByfFx5g/IMG-3551.jpg">
+
 * discuss & make final decision on game idea 
   * We used the no internet dinosaur game as our inspiration 
 * discuss theme for website and game 
-  * we used the no internet dinasour game as possible inspiration <img src ="https://i.postimg.cc/wByfFx5g/IMG-3551.jpg">
+  * we used the no internet dinasour game as possible inspiration 
+<img src ="https://i.postimg.cc/7LTvbrLt/Screen-Shot-2019-02-04-at-12-12-33-PM.png">
+
 * discuss goals for final product
   * snowboarding game 
 
@@ -30,9 +34,8 @@ Date: January 31, 2019
 
 ### Today's Work
 * [User Stories](https://docs.google.com/document/d/1RydpySzkc6KKhK3EsRtTfmlZ-hSfvxCSNY7H8DwcaIA/edit?usp=sharing)
-* [Game Code]
-* [Website Code](https://sloan-s-slayer-s-co.github.io/Game/)
-
+* [Game Code](https://github.com/sloan-s-slayer-s-co/Game)
+* [Website Code](https://sloan-s-slayer-s-co.github.io/Website/)
 
 
 ### Time Span
