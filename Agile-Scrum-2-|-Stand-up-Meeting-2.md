@@ -14,13 +14,13 @@ Date: February  4, 2019
 
 ### Agenda 
 * Stand-up meeting
-* debrief progress over the weekend 
+* Debrief progress over the weekend 
 * Discuss and plan presentation
 * Discuss and plan website 
-*Evalute progress and how much time we have remaining 
+* Evaluate progress and how much time we have remaining 
 
 ### Status Reports 
-* Sloan - Up to date with wiki
+* Sloan - Up to date with wiki and helping elsewhere
 * Kene - began and made major progress on the game
 * David -  mapped out website and made version 1.0
 * Drake - assists Kene with progress of game
