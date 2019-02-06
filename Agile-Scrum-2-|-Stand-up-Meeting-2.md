@@ -15,6 +15,7 @@ Date: February  4, 2019
 ### Agenda 
 * Stand-up meeting (below is a snapshot of what we were doing)
 <img src ="https://i.postimg.cc/85qqLK7k/DSCF9262-1.jpg">
+
 * Debrief progress over the weekend 
 * Discuss and plan presentation
 * Discuss and plan website 
