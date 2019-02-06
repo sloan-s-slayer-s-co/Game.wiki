@@ -8,6 +8,6 @@
 
 ### Our Different Pages 
 * [Sprint Planning - ]()
-* [Scrum 1 - ] ()
-* [Scrum 2 - ] ()
-* [Scrum 3 - ] ()
+* [Scrum 1 - January 31, 2019 ](https://github.com/sloan-s-slayer-s-co/Game/wiki/Agile-Scrum-1---Stand-up-Meeting-1)
+* [Scrum 2 - ]()
+* [Scrum 3 - ]()
