@@ -18,6 +18,12 @@ Date: January 29, 2019
 * Make a theme for the game
 * Begin layout for the website
 
+### Role Assignments
+* Sloan - Product Owner
+* Kene - Scrum Master
+* Ben - Writter 
+* Drake - Creator 
+* David - Developer 
 ### Time Span
 Presentation due date: Friday, Febuary 8th, 2019 
 Remaining Days: 10 
