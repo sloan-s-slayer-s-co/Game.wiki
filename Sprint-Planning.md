@@ -26,7 +26,7 @@ Date: January 29, 2019
 * David - Developer 
 ### Time Span
 Presentation due date: Friday, Febuary 8th, 2019 
-Remaining Days: 10 
+Remaining Days: **10** 
 
 
 
