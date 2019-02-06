@@ -14,6 +14,7 @@ Date: February  6, 2019
 
 ### Agenda 
 * Quick Stand up meeting (Below is us in the midst of it) 
+<img src ="https://i.postimg.cc/52jfmv6G/DSCF9274.jpg">
 * Debrief progress since Monday 
 * Discuss and finalize name of game
   * Final name: Snowboard Season 
