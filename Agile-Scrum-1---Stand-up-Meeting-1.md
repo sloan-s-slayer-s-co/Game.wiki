@@ -17,7 +17,7 @@ Date: January 31, 2019
 * discuss & make final decision on game idea 
   * We used the no internet dinosaur game as our inspiration 
 * discuss theme for website and game 
-  * we used the no internet dinasour game as inspiration <img src ="https://i.postimg.cc/SRpyLXmc/Screen-Shot-2019-02-04-at-12-12-33-PM.png">
+  * we used the no internet dinasour game as possible inspiration <img src ="https://i.postimg.cc/SRpyLXmc/Screen-Shot-2019-02-04-at-12-12-33-PM.png">
 * discuss goals for final product
   * snowboarding game 
 
@@ -34,8 +34,11 @@ Date: January 31, 2019
 * [Website Code](https://sloan-s-slayer-s-co.github.io/Game/)
 
 
+
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
 * Remaining Days: **8**  
+
+
 
 
