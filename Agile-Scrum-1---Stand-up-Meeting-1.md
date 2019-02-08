@@ -38,7 +38,7 @@ Date: January 31, 2019
 * [Website Code](https://sloan-s-slayer-s-co.github.io/Website/)
 
 ### Sprint Backlog Update
-<img scr ="https://i.postimg.cc/L67nRQYm/Screen-Shot-2019-02-07-at-8-42-25-PM.png"> 
+<img src ="https://i.postimg.cc/L67nRQYm/Screen-Shot-2019-02-07-at-8-42-25-PM.png">
 
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
