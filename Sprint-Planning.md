@@ -27,7 +27,7 @@ Date: January 29, 2019
 * David - Developer 
 
 ### Sprint Backlog 
-
+<img src ="https://i.postimg.cc/C5xzMWsx/Screen-Shot-2019-02-07-at-8-42-37-PM.png">
 
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
