@@ -41,6 +41,9 @@ Date: February  4, 2019
 * [Website Code](https://sloan-s-slayer-s-co.github.io/Website/)
 * [Power Point](https://docs.google.com/presentation/d/1rUSFNJLJkiH5sLUGaEZc91LOZxKDxB5QA3wAZWxly1M/edit?usp=sharing)
 
+### Sprint Backlog Update
+<img src="https://i.postimg.cc/1zY9cfGs/Screen-Shot-2019-02-07-at-8-42-15-PM.png">
+
 ### Time Span
 * Presentation due date: Friday, Febuary 8th, 2019 
 * Remaining Days: **8** 
