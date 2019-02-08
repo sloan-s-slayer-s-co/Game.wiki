@@ -26,6 +26,9 @@ Date: January 29, 2019
 * Drake - Creator 
 * David - Developer 
 
+### Burndown Chart 
+<img src="https://i.postimg.cc/vHsTqxVv/Screen-Shot-2019-02-07-at-9-41-50-PM.png">
+
 ### Sprint Backlog 
 <img src ="https://i.postimg.cc/C5xzMWsx/Screen-Shot-2019-02-07-at-8-42-37-PM.png">
 
