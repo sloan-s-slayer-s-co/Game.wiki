@@ -1,6 +1,6 @@
 Date: January 29, 2019
 
-#                                            Agile Scrum 1
+# Sprint Planning
 ## Outline
 ###  Attendees
 * Sloan
